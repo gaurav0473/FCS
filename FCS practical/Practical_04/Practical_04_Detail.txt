@@ -1,0 +1,36 @@
+Practical 04
+Title: Basic and User Status Commands
+
+Aim:
+To use the basic and user-status commands su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear with their options.
+
+Commands and Options Reference:
+1. whoami: Print effective user name
+2. id: User and group IDs (-u UID, -g GID, -G all groups, -un user name)
+3. who: Show who is logged on (-H include headings, -b last boot time, -a all)
+4. tty: Print file name of the terminal connected to standard input
+5. su / sudo:
+   - sudo whoami: Run command with superuser privileges
+   - sudo -u <user>: Run command as specified user
+   - sudo -l: List permitted commands for user
+   - sudo -k: Invalidate user's cached credentials
+6. uname: Print system information (-a all, -s kernel name, -r release, -m machine architecture)
+7. uptime: Tell how long the system has been running (-p pretty format)
+8. free: Display amount of free and used memory in the system (-h human-readable)
+9. hostname: Show system host name (-i host IP address)
+10. date: Display current date and time (-u UTC)
+11. cal: Display calendar (-3 display three months)
+12. man: Format and display the on-line manual pages (-f whatis lookup, -k apropos keyword search)
+13. help: Display information about builtin commands (-d short description)
+14. history: GNU History Library command list (e.g., history 5)
+15. clear: Clear the terminal screen (-x keep scrollback)
+16. reboot: Reboot the system (-f force, -p power off)
+
+Lab Steps Executed:
+- User Identity & Session: Inspected session via whoami, id, who -H, and tty.
+- Privilege Escalation: Evaluated elevated actions with sudo whoami, sudo -l, and revoked credentials with sudo -k.
+- System Telemetry: Checked kernel and OS parameters (uname -a), uptime, memory allocation (free -h), IP mapping (hostname -i), date (-u), and multi-month calendar (cal -3).
+- Help & History: Executed manual inquiries (man -f, man -k), built-in help (help cd, help -d echo), and logged recent executions (history 5).
+
+Result:
+All user-status, privilege, system-information, help and terminal-control commands were studied and executed, and the output of each was observed.

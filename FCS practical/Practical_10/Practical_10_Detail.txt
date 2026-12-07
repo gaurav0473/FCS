@@ -1,0 +1,22 @@
+Practical 10
+Title: Cloud Computing Service Models: IaaS, PaaS and SaaS
+
+Aim:
+To understand the basic concepts of cloud computing service models - IaaS, PaaS and SaaS - and perform a simple cloud-based practical activity.
+
+Theory & Models Overview:
+1. IaaS (Infrastructure as a Service):
+   - Definition: Delivers fundamental compute resources (virtual machines, physical servers, block storage, firewalls, and networks) over the Internet on demand.
+   - Analogy: Renting a blank computer/server hardware in the cloud.
+   - Example: Google Compute Engine (GCE), Amazon EC2.
+2. PaaS (Platform as a Service):
+   - Definition: Delivers a managed platform and runtime environment allowing developers to build, test, run, and scale applications without configuring underlying OS, web servers, or hardware.
+   - Analogy: Develop and deploy code directly without maintaining the OS or runtime patches.
+   - Example: Google App Engine, AWS Elastic Beanstalk, Microsoft Azure App Service.
+3. SaaS (Software as a Service):
+   - Definition: Delivers fully functional application software accessible over web browsers, eliminating local installation, maintenance, and host server overhead.
+   - Analogy: Using ready-to-run applications directly via the web.
+   - Example: Google Docs, Gmail, Microsoft 365.
+
+Service Model Summary:
+- IaaS: Provides infrastructure (Example

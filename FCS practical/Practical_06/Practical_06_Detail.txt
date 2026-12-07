@@ -1,0 +1,26 @@
+Practical 06
+Title: Linux Memory Management: free, vmstat, malloc and sbrk
+
+Aim:
+To implement and study Linux memory-management commands (free, vmstat), the memory-allocation calls (malloc, sbrk, mmap), and to analyse how memory is allocated and used by a running process.
+
+Key Concepts & Observations:
+1. Virtual vs Resident Memory:
+   - VIRT (Virtual Image): Total address space reserved by the process.
+   - RSS (Resident Set Size): Actual physical RAM pages loaded in memory.
+   - Demand Paging: The Linux kernel allocates physical pages only upon the first write access (page fault), not at malloc() time.
+2. System Diagnostics:
+   - free -h / free -m -t: Inspects total, used, free, shared, buff/cache, and available RAM.
+   - vmstat: Reports procs, memory, swap (si/so), block I/O (bi/bo), and CPU states.
+3. System Calls & Allocators:
+   - sbrk(): Directly shifts the program break (heap limit).
+   - malloc(): Uses brk/sbrk for small chunks below M_MMAP_THRESHOLD (128 KB) and maps anonymous pages via mmap() for large chunks, releasing them via munmap().
+
+Files Included:
+- sbrk_demo.c: Moves program break by +128 KB and restores it.
+- malloc_demo.c: Demonstrates small (heap/brk) vs large (mmap) allocations.
+- mem_demo.c: Interactive verification of VIRT vs RSS under demand paging.
+- run_all.sh: Automates compiling, running, and system monitoring.
+
+Result:
+Memory statistics were read with free and vmstat; sbrk() was used to move the program break; malloc() was observed to use brk() for small and mmap() for large requests; and the 100 MB experiment showed that VIRT grows at malloc() while RSS grows only when the memory is written (demand paging).

@@ -1,0 +1,26 @@
+Practical 02
+Title: Basic Commands of Linux OS: Navigation, File Manipulation and Viewing
+
+Aim:
+To build command-line fluency in Linux: navigate the filesystem (ls, cd), manipulate files (cp, mv, rm), view file contents (cat, less) and locate commands and documentation (whereis, whatis), along with their options.
+
+Command and Options Reference:
+1. ls: List directory contents (-l long format, -a hidden files, -h human-readable, -R recursive)
+2. cd: Change directory (~ home, .. parent, - previous directory, / root)
+3. cp: Copy files/directories (-r recursive, -i prompt before overwrite, -v verbose)
+4. mv: Move or rename (-i prompt, -f force, -v verbose)
+5. rm: Remove files/directories (-r recursive, -f force, -i interactive)
+6. cat: Display whole file (-n number lines, -b number non-empty, -E show $ at end)
+7. less: Paginated viewing (-N line numbers)
+8. whereis: Locate binary (-b), source (-s), and manual (-m) of a command
+9. whatis: One-line man page description (-w wildcard, -r regex)
+
+Lab Steps Executed:
+- Step 1: Directory creation (mkdir -p ~/linux_lab/docs) and navigation (cd, pwd).
+- Step 2: File creation (echo redirection) and manipulation (cp -v, mv -v, ls -R).
+- Step 3: Viewing file contents (cat -n, cat -E, less -N).
+- Step 4: Binary and documentation inquiry (whereis ls, whereis -b gcc, whatis cat, whatis less, whatis cp mv rm).
+- Step 5: Safe directory cleanup (rm -r -i ~/linux_lab).
+
+Result:
+Navigation, file manipulation, file viewing and help commands of Linux were executed successfully with their options, and the lab directory was cleaned safely using interactive removal.

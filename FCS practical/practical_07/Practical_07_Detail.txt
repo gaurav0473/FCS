@@ -1,0 +1,32 @@
+Practical 07
+Title: Version Control Basics: Fundamental Git Operations
+
+Aim:
+To understand the basic concepts of version control and perform fundamental Git operations: repository creation, staging, committing and viewing commit history.
+
+Theory:
+Git is a Distributed Version Control System (DVCS). Every file in a Git project transitions across three primary states:
+1. Modified (Working Directory): Changes made locally but not marked for commit.
+2. Staged (Staging Area / Index): Files marked via 'git add' to go into the next commit snapshot.
+3. Committed (Local Repository): Data safely stored in the local database via 'git commit'.
+
+Commands & Operations Reference:
+- git --version: Verify Git installation
+- git config --global: Set global username, email, and default branch (main)
+- git init: Initialize an empty local Git repository
+- git status / git status -s: Inspect state of working directory and staging area
+- git add <file> / git add .: Stage changes for commit
+- git commit -m "<msg>": Create a permanent commit snapshot
+- git diff: Inspect line-by-line differences before staging
+- git log: Review commit history (--oneline, --stat, --graph)
+
+Lab Execution Steps:
+1. Installation & configuration with user "Gaurav" and email "gaurav@users.noreply.github.com".
+2. Initialized repository in ~/git_demo.
+3. Created README.md and app.js, checked status, and staged files.
+4. Committed initial snapshot ("Initial commit: Add README.md and app.js").
+5. Appended text to README.md, reviewed differences with git diff, and committed update.
+6. Analyzed repository history using git log with formatting options.
+
+Result:
+A Git repository was created, files were staged and committed, changes were reviewed with git diff, and the commit history was inspected using git log with --oneline, --stat and --graph.

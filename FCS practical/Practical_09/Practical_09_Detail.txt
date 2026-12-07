@@ -1,0 +1,29 @@
+Practical 09
+Title: GitHub: Creating a Remote Repository and Synchronising with Local Repository
+
+Aim:
+To create and manage a GitHub repository and synchronise local and remote repositories using basic Git commands.
+
+Prerequisites:
+- Git installed on local machine
+- GitHub account: gaurav
+- HTTPS Personal Access Token (PAT) or SSH key for authentication
+
+Commands & Operations Reference:
+1. git remote add <name> <url>: Binds a remote URL to an alias (origin)
+2. git remote -v: Lists remote aliases and URLs for fetch and push
+3. git push <remote> <branch>: Uploads local branch commits to the remote repository (-u sets upstream)
+4. git clone <url> [dir]: Clones full remote repository to local workspace
+5. git fetch <remote>: Downloads remote updates without merging into working tree
+6. git pull <remote> <branch>: Fetches and integrates remote changes (fetch + merge)
+
+Lab Execution Steps:
+1. Created remote repository 'github-sync-demo' on GitHub under user 'gaurav'.
+2. Initialized local repository in ~/github-sync-demo, configured credentials, created README.md and index.js, and committed initial setup.
+3. Linked local repository to remote using 'git remote add origin https://github.com/gaurav/github-sync-demo.git' and verified using 'git remote -v'.
+4. Uploaded initial branch using 'git push -u origin main'.
+5. Tested cloning workflow by cloning to ~/cloned_project, appending new commits, and pushing back.
+6. Synchronized primary workspace with latest changes using 'git pull origin main' and verified commit history.
+
+Result:
+A GitHub repository (github-sync-demo) was created under the account gaurav, linked to a local repository with git remote add, and synchronised using git push, git clone and git pull.

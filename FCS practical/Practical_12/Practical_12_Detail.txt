@@ -1,0 +1,47 @@
+Practical 12
+Title: Virtualization: Creating and Using a Virtual Machine
+
+Aim: 
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Requirements:
+- Computer/Laptop (Minimum 4 GB RAM recommended)
+- Virtualization software: Oracle VM VirtualBox
+- Ubuntu Linux ISO file
+- Active Internet connection
+
+Theory & Architecture:
+Virtualization is a technology that allows a single physical host machine to run multiple isolated guest systems simultaneously called Virtual Machines (VMs). A VM behaves as an independent physical computer with dedicated CPU, RAM, disk storage, and networking interfaces.
+Architectural Layers:
+Physical Hardware -> Host OS -> VirtualBox (Hypervisor Type 2) -> Virtual Machine -> Guest OS (Ubuntu Linux)
+
+VM Configuration Parameters:
+- Virtualization software: Oracle VirtualBox
+- Virtual machine name: Ubuntu-Lab
+- Guest operating system: Ubuntu Linux (64-bit)
+- RAM allocated: 2048 MB (2 GB)
+- Virtual hard disk: 20 GB, VDI, dynamically allocated
+
+Lab Execution Steps:
+1. Created VM 'Ubuntu-Lab' inside Oracle VM VirtualBox with 2048 MB RAM and 20 GB dynamically allocated virtual storage.
+2. Attached Ubuntu ISO to optical drive, booted the installer, and configured user account.
+3. Booted into Ubuntu-Lab and executed basic Linux commands inside the guest terminal:
+   - pwd, ls
+   - mkdir lab && cd lab
+   - echo "Virtualization Lab" > test.txt
+   - cat test.txt
+   - uname -a
+   - free -h
+
+Observation Table:
+- Virtualization software: Oracle VirtualBox
+- Virtual machine name: Ubuntu-Lab
+- Guest operating system: Ubuntu Linux
+- RAM allocated: 2 GB
+- Virtual disk: 20 GB
+- Directory created: lab
+- File created: test.txt
+- File content: Virtualization Lab
+
+Result:
+A virtual machine named Ubuntu-Lab was created using VirtualBox, Ubuntu Linux was installed in it and basic Linux operations were performed inside the virtual machine. Thus, the concept of virtualization was successfully demonstrated.

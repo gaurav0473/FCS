@@ -1,0 +1,32 @@
+Practical 03
+Title: Directory-oriented Commands: cd, pwd, mkdir, rmdir and their Options
+
+Aim:
+To manage the Linux directory hierarchy using pwd, cd, mkdir and rmdir, including logical/physical paths, nested directory creation with permissions, and safe removal of empty directories.
+
+Commands and Options Reference:
+1. pwd:
+   - -L : Logical path (default, preserves symbolic links)
+   - -P : Physical path (resolves symbolic links to physical filesystem structure)
+2. cd:
+   - cd / cd ~ : Home directory
+   - cd ..     : Parent directory
+   - cd -      : Previous working directory
+   - cd /      : Root directory
+   - -P        : Follow physical path structure
+3. mkdir:
+   - -p : Create parent directories as needed without error
+   - -m : Set file mode/permissions during creation (e.g., -m 755)
+   - -v : Verbose output (print message for each directory created)
+4. rmdir:
+   - -p : Remove parent directories along with empty target
+   - -v : Verbose output
+   - Safe behavior: Refuses to delete non-empty directories to prevent data loss.
+
+Lab Steps Executed:
+- Symlink & Path Resolution: Created a real target directory in /tmp and linked to ~/link_dir. Evaluated pwd -L vs pwd -P.
+- Advanced mkdir: Created nested directory structures with specific permissions (mkdir -pm 755 app/build/logs/2026) and multi-branch projects (mkdir -pv project/src/utils project/docs).
+- Safe Removal: Tested rmdir against non-empty parent directories and successfully pruned empty nested paths with rmdir -pv.
+
+Result:
+Directory commands pwd, cd, mkdir and rmdir were executed with the options -L, -P, -p, -m and -v; the difference between logical and physical paths and the safety of rmdir (it refuses to delete non-empty directories) were observed.

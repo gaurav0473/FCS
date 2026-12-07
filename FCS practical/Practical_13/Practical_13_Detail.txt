@@ -1,0 +1,27 @@
+Practical 13
+Title: System Performance Monitoring: top, htop, vmstat, iostat and free
+
+Aim:
+To analyse computer system performance by monitoring CPU utilisation, memory usage, disk activity and running processes using Linux monitoring commands such as top, htop, vmstat, iostat and free.
+
+Requirements:
+- Computer/Laptop or Ubuntu virtual machine
+- Ubuntu/Linux operating system
+- Terminal
+
+Theory & Monitoring Utilities:
+1. top: Real-time display of active tasks, system load averages, CPU breakdown (%user, %system, %idle), and per-process memory consumption.
+2. htop: Enhanced interactive process viewer providing visual color bars for per-core CPU, RAM, swap, and interactive tree management (F10 to quit).
+3. vmstat: Virtual memory statistics reporter displaying runnable/blocked processes (procs), memory caches, swap in/out (si/so), block I/O (bi/bo), and CPU activity.
+4. iostat: System monitor utility (from sysstat package) reporting CPU utilization and read/write transfer rates across physical storage devices (vda, etc.).
+5. free: Instant summary of total, used, free, shared, buffer/cache, and available system RAM.
+
+Observation Table:
+- top: Monitored CPU & processes (Load average, task counts, %CPU, memory, sorted process list).
+- htop: Monitored CPU, memory & processes (Interactive bars for CPU cores, RAM, swap, PID hierarchy).
+- vmstat: Monitored CPU & memory (Procs r/b, memory, swap si/so, io bi/bo, cpu us/sy/id/wa).
+- iostat: Monitored disk activity (Device read/write rates and KB throughput per second).
+- free -h: Monitored memory & swap (Total, used, free, cache, and available RAM).
+
+Result:
+The performance of the Linux system was analysed by monitoring CPU utilisation, memory usage, disk activity and running processes using the top, htop, vmstat, iostat and free commands.

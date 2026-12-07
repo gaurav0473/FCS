@@ -1,0 +1,22 @@
+Practical 08
+Title: Linux Command-Line Operations: File Management, Navigation, Viewing and Help
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing (cat, less, head, tail) and obtaining command help (man, whatis, info, --help).
+
+Command Quick-Reference:
+1. Navigation: pwd, ls (-l, -a, -h), cd (~, .., -)
+2. Management: mkdir (-p, -v), touch, cp (-r, -i), mv (-i, -v), rm (-r, -f, -i), rmdir
+3. Viewing: cat (-n), less (/etc/services), head (-n), tail (-n)
+4. Help Systems: whatis, --help, man (-f, -k)
+
+Lab Execution Steps:
+1. Environment navigation: Evaluated working directory with pwd, listed detailed directory structures with ls -la.
+2. Directory & file creation: Created nested folders ~/cli_lab/notes and ~/cli_lab/data, then populated them using touch.
+3. Manipulation: Appended text using redirection, created backups with cp, moved and renamed files using mv.
+4. Viewing: Displayed files with cat -n, paginated through system files with less, and extracted top/bottom lines using head -n 5 and tail -n 5 on /etc/passwd.
+5. Help commands: Looked up one-line descriptions (whatis cp, whatis ls), command-line syntax flags (cp --help), manual pages (man mkdir), and keyword searches (man -k directory).
+6. Safe cleanup: Cleaned lab directory interactively using rm -i and rmdir.
+
+Result:
+Basic Linux command-line operations for navigation, file and directory management, file viewing and help systems were performed successfully.

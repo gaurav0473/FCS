@@ -1,0 +1,28 @@
+Practical 01
+Title: Installation of Linux, Introduction to GCC, Time Stamping and Makefile
+
+Aim:
+To install and configure Linux on a VirtualBox virtual machine, to study the GCC compiler (compilation and execution of a C program), to understand file time stamps, and to automate the build of a multi-file program using a Makefile.
+
+1(a). Installation, Configuration & Customisation of Linux:
+- Parameter:
+  * Virtualization software: Oracle VM VirtualBox
+  * Guest OS: Ubuntu Linux (64-bit)
+  * RAM: 2048 MB / 4096 MB
+  * Virtual disk: 20 GB, VDI, dynamically allocated
+  * User name: gaurav
+
+1(b). GCC Stages of Compilation:
+- Preprocessing: gcc -E hello.c -o hello.i
+- Compilation: gcc -S hello.c -o hello.s
+- Assembly: gcc -c hello.c -o hello.o
+- Linking: gcc hello.o -o hello_linked
+
+1(c). Timestamps and Makefile:
+- Timestamps tracked: atime (access), mtime (modification), ctime (change/metadata)
+- Inspected with: stat <filename>
+- Updated with: touch -a, touch -m, touch -t [[CC]YY]MMDDhhmm[.ss]
+- Build automation: 'make' recompiles only modified dependencies; 'make clean' removes build artifacts.
+
+Result:
+Linux (Ubuntu) was installed and configured on VirtualBox, GCC was installed and used to compile and run C programs through all four compilation stages, file timestamps were studied with stat/touch, and a multi-file program was built and cleaned automatically with a Makefile.

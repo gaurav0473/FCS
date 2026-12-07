@@ -1,0 +1,20 @@
+Practical 05
+Title: Process Creation using fork(), exec() and wait()
+
+Aim:
+To write programs that create and manage processes using the system calls fork(), exec() and wait(), and to study parent-child relationships and the process life cycle in Linux.
+
+Core Concepts:
+1. fork(): Duplicates calling process. Returns 0 to child, child PID to parent, -1 on failure.
+2. exec() family (execlp): Replaces existing process image with a new executable. Does not return on success.
+3. wait() / waitpid(): Blocks parent until child terminates; retrieves termination status (WIFEXITED, WEXITSTATUS) and avoids zombie processes.
+4. Process Hierarchy: Inspected using getpid(), getppid(), ps, and pstree.
+
+Programs and Scripts Included:
+- fork_demo.c: Demonstrates fork() branching and PID/PPID discovery.
+- exec_demo.c: Child replaces its process image with 'ls -l' via execlp().
+- wait_demo.c: Child sleeps and exits with code 42; parent receives exit status via wait().
+- process_tree.sh: Compiles and runs all C programs and displays the process tree with ps --forest.
+
+Result:
+Child processes were created with fork(), their memory image was replaced with exec(), and the parent was synchronised with the child using wait(); the PID/PPID relationship and exit status (42) of the child were verified.
